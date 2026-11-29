@@ -1,0 +1,8 @@
+{
+  "installCommand": "cd yst-architect-portfolio && npm install",
+  "buildCommand": "cd yst-architect-portfolio && npm run build",
+  "outputDirectory": "yst-architect-portfolio/dist/client",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
